@@ -1,0 +1,58 @@
+treated_fips,treated_county,match_rank,control_fips,control_county,distance
+13123,"Gilmer County, GA",1,51083,"Halifax County, VA",0.374
+13123,"Gilmer County, GA",2,01133,"Winston County, AL",0.388
+13123,"Gilmer County, GA",3,48457,"Tyler County, TX",0.443
+17099,"LaSalle County, IL",1,18177,"Wayne County, IN",0.652
+17099,"LaSalle County, IL",2,39029,"Columbiana County, OH",0.685
+17099,"LaSalle County, IL",3,17199,"Williamson County, IL",0.697
+20125,"Montgomery County, KS",1,29207,"Stoddard County, MO",0.269
+20125,"Montgomery County, KS",2,17121,"Marion County, IL",0.276
+20125,"Montgomery County, KS",3,19179,"Wapello County, IA",0.311
+21075,"Fulton County, KY",1,47083,"Houston County, TN",0.346
+21075,"Fulton County, KY",2,21055,"Crittenden County, KY",0.357
+21075,"Fulton County, KY",3,54013,"Calhoun County, WV",0.375
+21187,"Owen County, KY",1,21069,"Fleming County, KY",0.407
+21187,"Owen County, KY",2,21079,"Garrard County, KY",0.441
+21187,"Owen County, KY",3,21011,"Bath County, KY",0.538
+28001,"Adams County, MS",1,21035,"Calloway County, KY",0.276
+28001,"Adams County, MS",2,37017,"Bladen County, NC",0.312
+28001,"Adams County, MS",3,48223,"Hopkins County, TX",0.34
+28097,"Montgomery County, MS",1,01027,"Clay County, AL",0.308
+28097,"Montgomery County, MS",2,13287,"Turner County, GA",0.335
+28097,"Montgomery County, MS",3,05011,"Bradley County, AR",0.337
+28101,"Newton County, MS",1,28043,"Grenada County, MS",0.096
+28101,"Newton County, MS",2,28017,"Chickasaw County, MS",0.251
+28101,"Newton County, MS",3,28025,"Clay County, MS",0.256
+29179,"Reynolds County, MO",1,29197,"Schuyler County, MO",0.612
+29179,"Reynolds County, MO",2,26003,"Alger County, MI",0.632
+29179,"Reynolds County, MO",3,17151,"Pope County, IL",0.683
+29187,"St. Francois County, MO",1,39141,"Ross County, OH",0.621
+29187,"St. Francois County, MO",2,39145,"Scioto County, OH",0.651
+29187,"St. Francois County, MO",3,39071,"Highland County, OH",0.719
+32023,"Nye County, NV",1,04007,"Gila County, AZ",0.414
+32023,"Nye County, NV",2,53049,"Pacific County, WA",0.899
+32023,"Nye County, NV",3,35017,"Grant County, NM",1.187
+40091,"McIntosh County, OK",1,47005,"Benton County, TN",0.482
+40091,"McIntosh County, OK",2,54089,"Summers County, WV",0.932
+40091,"McIntosh County, OK",3,47071,"Hardin County, TN",0.991
+40141,"Tillman County, OK",1,40075,"Kiowa County, OK",0.196
+40141,"Tillman County, OK",2,47127,"Moore County, TN",0.33
+40141,"Tillman County, OK",3,40067,"Jefferson County, OK",0.33
+45011,"Barnwell County, SC",1,05107,"Phillips County, AR",0.121
+45011,"Barnwell County, SC",2,13131,"Grady County, GA",0.186
+45011,"Barnwell County, SC",3,28145,"Union County, MS",0.197
+45069,"Marlboro County, SC",1,45033,"Dillon County, SC",0.18
+45069,"Marlboro County, SC",2,12049,"Hardee County, FL",0.265
+45069,"Marlboro County, SC",3,51147,"Prince Edward County, VA",0.343
+47031,"Coffee County, TN",1,21107,"Hopkins County, KY",0.198
+47031,"Coffee County, TN",2,37167,"Stanly County, NC",0.295
+47031,"Coffee County, TN",3,28109,"Pearl River County, MS",0.379
+47109,"McNairy County, TN",1,47185,"White County, TN",0.162
+47109,"McNairy County, TN",2,54053,"Mason County, WV",0.264
+47109,"McNairy County, TN",3,05083,"Logan County, AR",0.387
+48163,"Frio County, TX",1,48389,"Reeves County, TX",0.237
+48163,"Frio County, TX",2,05133,"Sevier County, AR",0.393
+48163,"Frio County, TX",3,48505,"Zapata County, TX",0.419
+48481,"Wharton County, TX",1,22011,"Beauregard Parish, LA",0.375
+48481,"Wharton County, TX",2,13275,"Thomas County, GA",0.383
+48481,"Wharton County, TX",3,48321,"Matagorda County, TX",0.53

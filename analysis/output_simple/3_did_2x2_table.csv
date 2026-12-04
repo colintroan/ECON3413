@@ -1,0 +1,4 @@
+treated,Before,After,Change
+Closure counties,41.93,52.86,10.93
+Matched comparison counties,40.9,53.2,12.3
+Difference-in-differences,,,-1.37

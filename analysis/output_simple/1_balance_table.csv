@@ -1,0 +1,5 @@
+Variable,Treated mean,Matched controls mean,All controls mean,Std. diff BEFORE matching,Std. diff AFTER matching
+Deaths of despair per 100k (2010-14),41.901,40.87,36.613,0.304,0.059
+Log population,10.064,10.021,9.575,0.524,0.046
+Share aged 65+,0.174,0.173,0.18,-0.155,0.031
+Log per-capita income,10.324,10.322,10.466,-0.787,0.013

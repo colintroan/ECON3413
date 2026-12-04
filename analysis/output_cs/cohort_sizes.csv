@@ -1,0 +1,27 @@
+sample,cohort,n_counties,n_complete,n_converted,post_periods_in_panel
+nonmetro (main),never-treated,1799,0,0,
+nonmetro (main),2014,6,5,1,11
+nonmetro (main),2015,7,4,3,10
+nonmetro (main),2016,14,8,6,9
+nonmetro (main),2017,3,3,0,8
+nonmetro (main),2018,7,3,4,7
+nonmetro (main),2019,13,10,3,6
+nonmetro (main),2020,11,4,7,5
+nonmetro (main),2021,5,3,2,4
+nonmetro (main),2022,4,1,3,3
+nonmetro (main),2023,4,2,2,2
+nonmetro (main),2024,6,4,2,1
+all counties,never-treated,2925,0,0,
+all counties,2014,8,5,3,11
+all counties,2015,12,7,5,10
+all counties,2016,18,10,8,9
+all counties,2017,5,5,0,8
+all counties,2018,9,5,4,7
+all counties,2019,18,14,4,6
+all counties,2020,15,7,8,5
+all counties,2021,7,3,4,4
+all counties,2022,5,2,3,3
+all counties,2023,5,2,3,2
+all counties,2024,8,6,2,1
+nonmetro (main),dropped_pre2014_closure,50,,,
+all counties,dropped_pre2014_closure,70,,,

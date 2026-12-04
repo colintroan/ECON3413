@@ -1,0 +1,117 @@
+hospital,address,city,state,zip,county,ruca,cbsa,medicare,beds,month,year,converted,month_num,fips,treat_year
+Georgiana Medical Center,515 N MIRANDA AVENUE,Georgiana,AL,36033.0,Butler   ,10.0,Neither,MDH,22.0,March,2019,0,3,01013,2019
+Thomasville Regional Medical Center,300 MED PARK DRIVE,THOMASVILLE,AL,36784.0,Clarke   ,7.0,Neither,PPS,29.0,September,2024,0,9,01025,2025
+Sitka Community Hospital,209 MOLLER DRIVE,Sitka,AK,99835.0,"Sitka,  ",7.0,Neither,CAH,12.0,July,2019,1,7,02220,2020
+Cochise Regional Hospital,2174 WEST OAK AVENUE,Douglas,AZ,85607.0,Cochise   ,4.0,Metro,CAH,25.0,July,2015,0,7,04003,2016
+Adventist Health Feather River,5974 PENTZ ROAD,Paradise,CA,95969.0,Butte   ,4.1,Metro,MDH,100.0,November,2018,0,11,06007,2019
+Coalinga Regional Medical Center,1191 PHELPS AVENUE,Coalinga,CA,93210.0,Fresno   ,4.0,Metro,SCH,22.0,May,2018,0,5,06019,2018
+Shands Starke Regional Medical Center,922 E Call St,Starke,FL,32091.0,Bradford   ,2.0,Neither,CAH,25.0,April,2020,1,4,12007,2020
+Shands Lake Shore Regional Medical Center,368 NE FRANKLIN ST,LAKE CITY,FL,32055.0,Columbia,4.0,Micro,PPS,87.0,August,2020,0,8,12023,2021
+Campbellton-Graceville Hospital,5429 COLLEGE DR,Graceville,FL,32440.0,Jackson   ,7.1,Neither,CAH,25.0,June,2017,0,6,12063,2017
+Regional General Hospital,125 SW 7TH ST,Williston,FL,32696.0,Levy   ,2.0,Neither,PPS,20.0,June,2019,0,6,12075,2019
+Shands Live Oak Regional Medical Center,1100 SW 11th St,Live Oak,FL,32060.0,Suwannee   ,7.0,Neither,CAH,25.0,April,2020,1,4,12121,2020
+North Georgia Medical Center,1362 SOUTH MAIN STREET,Ellijay,GA,30540.0,Gilmer   ,7.0,Neither,PPS,40.0,June,2016,1,6,13123,2016
+Northridge Medical Center,70 Medical Center Dr,Commerce,GA,30529.0,Jackson,7.0,Micro,PPS,27.0,October,2020,1,10,13157,2021
+Southwest Georgia Regional Medical Center,361 Randolph St,Cuthbert,GA,39840.0,Randolph,7.0,Neither,CAH,25.0,October,2020,0,10,13243,2021
+Lower Oconee Community Hospital,111 N THIRD STREET,Glenwood,GA,30428.0,Wheeler   ,10.2,Neither,CAH,25.0,June,2014,0,6,13309,2014
+St. Margaret's Health - Spring Valley,600 E 1ST ST,SPRING VALLEY,IL,61362.0,Bureau,4.0,Micro,MDH,44.0,June,2023,0,6,17011,2023
+Galesburg Cottage Hospital,695 N KELLOGG ST,GALESBURG,IL,61401.0,Knox,4.0,Micro,MDH,96.0,January,2022,1,1,17095,2022
+St. Mary’s Hospital,111  SPRING STREET,Streator,IL,61364.0,LaSalle,4.0,Micro,PPS,94.0,January,2016,1,1,17099,2016
+Indiana University Health Blackford Hospital,410 Pilgrim Blvd,Hartford City,IN,47348.0,Blackford,9.0,Neither,CAH,15.0,October,2023,1,10,18009,2024
+Fayette Regional Health System,1941 VIRGINIA AVE,Connersville,IN,47331.0,Fayette   ,4.0,Micro,PPS,45.0,July,2019,1,7,18041,2020
+Ascension St. Vincent Dunn,1600 23RD STREET,BEDFORD,IN,47421.0,Lawrence,4.0,Micro,CAH,25.0,December,2022,1,12,18093,2023
+Blessing Health Keokuk,1600 MORGAN STREET,KEOKUK,IA,52632.0,Lee,4.0,Micro,MDH,49.0,September,2022,0,9,19111,2023
+MercyOne Primghar Medical Center,255 N WELCH AVENUE,PRIMGHAR,IA,51245.0,O'Brien,10.0,Neither,CAH,14.0,September,2024,0,9,19141,2025
+Horton Community Hospital,240 WEST 18TH STREET,Horton,KS,66439.0,Brown   ,10.3,Neither,CAH,15.0,March,2019,0,3,20013,2019
+Herington Hospital,100 E HELEN STREET,HERINGTON,KS,67449.0,Dickinson,10.0,Neither,CAH,15.0,October,2023,0,10,20041,2024
+Oswego Community Hosp,800 BARKER DRIVE,Oswego,KS,67356.0,Labette   ,10.2,Micro,CAH,12.0,February,2019,0,2,20099,2019
+Saint Luke's Cushing Hospital,711 Marshall St,Leavenworth,KS,66048.0,Leavenworth   ,4.0,Metro,PPS,24.0,July,2020,1,7,20103,2021
+Mercy Hosp Independence,800 WEST MYRTLE STREET,Independence,KS,67301.0,Montgomery   ,7.2,Micro,PPS,41.0,October,2015,1,10,20125,2016
+Community HealthCare System - St. Marys,206 Grand Ave,St. Marys,KS,66536.0,Pottawatomie,7.0,Metro,CAH,8.0,June,2021,1,6,20149,2021
+Sumner Community Hospital,1323 North A Street,Wellington,KS,67152.0,Sumner   ,7.0,Metro,PPS,42.0,March,2020,0,3,20191,2020
+Parkway Regional Hospital,2000 HOLIDAY LANE,Fulton,KY,42041.0,Fulton   ,7.2,Micro,PPS,48.0,March,2015,0,3,21075,2015
+Nicholas County Hosp,2325 CONCRETE ROAD,Carlisle,KY,40311.0,Nicholas   ,10.2,Neither,CAH,16.0,May,2014,0,5,21181,2014
+New Horizons Medical Center,330 ROLAND AVENUE,Owenton,KY,40359.0,Owen   ,10.2,Neither,CAH,25.0,February,2016,1,2,21187,2016
+Southeast Regional Medical Center,719 AVENUE G,KENTWOOD,LA,70444.0,Tangipahoa Parish,10.0,Metro,PPS,14.0,August,2022,1,8,22105,2023
+Doctors Hospital at Deer Creek,815 SOUTH 10TH STREET,Leesville,LA,71446.0,Vernon Parish,7.0,Micro,PPS,10.0,January,2019,0,1,22115,2019
+Parkview Adventist Medical Center,329 MAIN ST,Brunswick,ME,4011.0,Cumberland   ,4.1,Metro,PPS,55.0,June,2015,1,6,23005,2015
+Southern Maine Health Care - Sanford Medical Center,25 JUNE STREET,Sanford,ME,4073.0,York   ,4.1,Metro,PPS,46.0,October,2015,1,10,23031,2016
+Edward W. McCready Memorial Hospital,201 Hall Hwy,Crisfield,MD,21817.0,Somerset   ,10.0,Metro,PPS,3.0,March,2020,1,3,24039,2020
+Spectrum Health Kelsey Hospital,418 WASHINGTON AVE,LAKEVIEW,MI,48850.0,Montcalm,10.0,Metro,CAH,25.0,October,2023,0,10,26117,2024
+Aspirus Ontonagon Hospital,601 S SEVENTH ST,ONTONAGON,MI,49953.0,Ontonagon,10.0,Neither,CAH,25.0,April,2024,1,4,26131,2024
+Mayo Clinic Health System-Springfield,625 Jackson Ave N,Springfield,MN,56087.0,Brown   ,10.0,Micro,CAH,24.0,March,2020,1,3,27015,2020
+Albert Lea - Mayo Clinic Health System,404 WEST FOUNTAIN STREET,Albert Lea,MN,56007.0,Freeborn   ,4.0,Micro,SCH,142.0,June,2019,1,6,27047,2019
+Albany Area Hospital,300 THIRD AVENUE,Albany,MN,56307.0,Stearns   ,2.0,Metro,CAH,17.0,December,2015,0,12,27145,2016
+Merit Health Natchez-Community Campus,129 JEFFERSON DAVIS BLVD BOX 1203,Natchez,MS,39120.0,Adams   ,4.0,Micro,PPS,101.0,November,2015,0,11,28001,2016
+Kilmichael Hospital,301 LAMAR AVENUE,Kilmichael,MS,39747.0,Montgomery   ,8.0,Neither,MDH,19.0,January,2015,1,1,28097,2015
+Pioneer Community Hospital of Newton,"9421 EAST SIDE DRIVE EXTENSION, POB 299",Newton,MS,39345.0,Newton   ,7.0,Neither,CAH,21.0,December,2015,0,12,28101,2016
+Audrain Community Hospital,620 E MONROE,MEXICO,MO,65265.0,Audrain,4.0,Micro,SCH,40.0,March ,2022,0,3,29007,2022
+Black River Community Medical Center,217 PHYSICIANS PARK DRIVE,POPLAR BLUFF,MO,63901.0,Butler   ,4.0,Micro,PPS,3.0,August,2019,1,8,29023,2020
+Callaway Community Hospital,10 SOUTH HOSPITAL DRIVE,FULTON,MO,65251.0,Callaway,4.0,Metro,PPS,18.0,March ,2022,0,3,29027,2022
+Pinnacle Regional Hospital,17651 Hwy B,Boonville,MO,65233.0,Cooper   ,2.0,Neither,PPS,46.0,January,2020,0,1,29053,2020
+Twin Rivers Regional Medical Center,1301 FIRST ST,Kennett,MO,63857.0,Dunklin   ,4.0,Micro,PPS,100.0,June,2018,0,6,29069,2018
+SoutheastHEALTH Center of Reynolds County,100 HWY 21 N,Ellington,MO,63638.0,Reynolds   ,2.0,Neither,CAH,21.0,March,2016,0,3,29179,2016
+Southeast Health Center of Ripley County,109 PLUM ST,Doniphan,MO,63935.0,Ripley   ,10.2,Neither,MDH,21.0,October,2018,1,10,29181,2019
+Sac-Osage Hospital,700 GIESLER DRIVE,Osceola,MO,64776.0,St. Clair   ,9.0,Neither,SCH,47.0,September,2014,0,9,29185,2015
+Parkland Health Center-Weber Road,1212 WEBER RD,Farmington,MO,63640.0,St. Francois   ,4.1,Micro,RRC,98.0,August,2015,0,8,29187,2016
+I-70 Community Hospital,"105 HOSPITAL DRIVE, BUILDING B",Sweet Springs,MO,65351.0,Saline   ,10.0,Micro,CAH,15.0,February,2019,0,2,29195,2019
+Tilden Community Hosp,"P O BOX 340, 308 WEST 2ND",Tilden,NE,68781.0,Antelope,10.2,Neither,CAH,20.0,June,2014,1,6,31003,2014
+MercyOne Oakland Medical Center,601 EAST SECOND ST,OAKLAND,NE,68045.0,Burt,10.0,Neither,CAH,16.0,July,2021,1,7,31021,2022
+Nye Regional Medical Ctr,825 ERIE MAIN ST (AKA SOUTH MAIN),Tonopah,NV,89049.0,Nye,5.0,Micro,SCH,10.0,August,2015,0,8,32023,2016
+Acoma-Canoncito-Laguna Service Unit,80B Veterans Blvd,Acoma,NM,87034.0,Cibola,2.0,Micro,IHS,6.0,February,2022,1,2,35006,2022
+Lake Shore Health Care Center – TLC Network,845 ROUTES 5 AND 20,Irving,NY,14081.0,Chautauqua   ,10.1,Micro,PPS,25.0,November,2017,1,11,36013,2018
+Tri-Town Regional Hospital,43 WEST PEARL STREET,Sidney,NY,13838.0,Delaware   ,7.2,Neither,PPS,4.0,January,2018,1,1,36025,2018
+Moses-Ludington Hospital,1019 WICKER STREET,Ticonderoga,NY,12883.0,Essex   ,7.0,Neither,CAH,25.0,April,2018,1,4,36031,2018
+Vidant Pungo Hospital,210 EAST WATER ST,Belhaven,NC,27810.0,Beaufort   ,10.2,Micro,CAH,25.0,June,2014,0,6,37013,2014
+Davie Medical Center – Mocksville,223 HOSPITAL STREET,Mocksville,NC,27028.0,Davie   ,7.1,Metro,PPS,10.0,March,2017,0,3,37059,2017
+Novant Health Franklin Medical Center,100 HOSPITAL DR BOX 609,Louisburg,NC,27549.0,Franklin   ,7.0,Metro,PPS,70.0,October,2015,1,10,37069,2016
+Our Community Hospital,921 JUNIOR HIGH ROAD,Scotland Neck,NC,27874.0,Halifax   ,10.1,Micro,CAH,20.0,December,2017,1,12,37083,2018
+Martin General Hospital,310 S MCCASKEY RD,WILLIAMSTON,NC,27892.0,Martin,7.0,Neither,MDH,43.0,August,2023,0,8,37117,2024
+Sandhills Regional Med Ctr,1000 WEST HAMLET AVENUE,Hamlet,NC,28345.0,Richmond   ,4.0,Micro,PPS,64.0,November,2017,0,11,37153,2018
+Yadkin Valley Community Hospital,624 WEST MAIN ST,Yadkinville,NC,27055.0,Yadkin   ,2.0,Metro,CAH,15.0,May,2015,0,5,37197,2015
+Doctors Hospital of Nelsonville,1950 MOUNT ST MARYS DRIVE,Nelsonville,OH,45764.0,Athens,7.2,Micro,CAH,25.0,October,2014,1,10,39009,2015
+Community Memorial Hospital,208 N COLUMBUS ST,HICKSVILLE,OH,43526.0,Defiance,7.0,Micro,CAH,25.0,May,2024,0,5,39039,2024
+Sayre Community Hospital,911 HOSPITAL DRIVE,Sayre,OK,73662.0,Beckham   ,7.2,Micro,PPS,22.0,August,2018,0,8,40009,2019
+Mercy Hospital El Reno,2115 PARKVIEW DRIVE,El Reno,OK,73036.0,Canadian   ,4.1,Metro,PPS,48.0,April,2019,0,4,40017,2019
+Latimer County General Hospital,806 STATE HIGHWAY 2 NORTH,Wilburton,OK,74578.0,Latimer   ,7.0,Neither,MDH,33.0,October,2018,0,10,40077,2019
+Epic Medical Center,1 HOSPITAL DRIVE,Eufaula,OK,74432.0,McIntosh   ,10.2,Neither,MDH,33.0,May,2016,1,5,40091,2016
+Memorial Hospital & Physician Group,319 EAST JOSEPHINE,Frederick,OK,73542.0,Tillman   ,7.1,Neither,SCH,37.0,March,2016,1,3,40141,2016
+UPMC Lock Haven,24 CREE DRIVE,LOCK HAVEN,PA,17745.0,Clinton,4.0,Micro,MDH,25.0,March,2023,1,3,42035,2023
+Mid-Valley Hospital,1400 MAIN STREET,Peckville,PA,18452.0,Lackawanna   ,1.0,Metro,CAH,25.0,June,2014,1,6,42069,2014
+Ellwood City Medical Center ,724 Perishing Street,Ellwood City,PA,16117.0,Lawrence   ,2.0,Micro,MDH,52.0,December,2019,0,12,42073,2020
+UPMC Susquehanna Sunbury,350 N 11th St,Sunbury,PA,17801.0,Northumberland   ,4.0,Micro,MDH,70.0,January,2020,0,1,42097,2020
+Southern Palmetto Hospital,811  REYNOLDS ROAD,Barnwell,SC,29812.0,Barnwell   ,7.1,Neither,SCH,30.0,January,2016,0,1,45011,2016
+Fairfield Memorial Hospital,321 BYPASS PO BOX 620,Winnsboro,SC,29180.0,Fairfield   ,2.0,Metro,CAH,25.0,December,2018,0,12,45039,2019
+Marlboro Park Hospital,1138 CHERAW HIGHWAY,Bennetsville,SC,29512.0,Marlboro   ,4.0,Micro,PPS,94.0,April,2015,0,4,45069,2015
+Jellico Regional Hospital,188 HOSPITAL LANE,JELLICO,TN,37762.0,Campbell,10.0,Metro,CAH,25.0,March,2024,0,3,47013,2024
+McKenzie Regional Hospital,161 HOSPITAL DRIVE,McKenzie,TN,38201.0,Carroll   ,7.0,Neither,PPS,29.0,September,2018,0,9,47017,2019
+Cumberland River Hospital,100 OLD JEFFERSON ST,Celina,TN,38551.0,Clay   ,6.0,Neither,PPS,1.0,August,2020,0,8,47027,2021
+United Regional Medical Center,481 INTERSTATE DRIVE,Manchester,TN,37355.0,Coffee   ,4.0,Micro,PPS,53.0,July,2015,0,7,47031,2016
+Decatur County General Hospital,969 Tennessee Ave S,Parsons,TN,38363.0,Decatur   ,10.0,Neither,MDH,40.0,April,2020,0,4,47039,2020
+Jamestown Regional Medical Center,436 CENTRAL AVENUE WEST,Jamestown,TN,38556.0,Fentress   ,10.2,Neither,SCH,54.0,June,2019,0,6,47049,2019
+Gibson General Hospital,200 HOSPITAL DR,Trenton,TN,38382.0,Gibson   ,7.0,Neither,MDH,41.0,January,2014,1,1,47053,2014
+Humboldt General Hosp,3525 CHERE CAROL RD,Humboldt,TN,38343.0,Gibson   ,7.1,Neither,PPS,42.0,January,2014,1,1,47053,2014
+Takoma Regional Hospital,1420 TUSCULUM BOULEVARD,Greeneville,TN,37745.0,Greene   ,4.0,Micro,MDH,73.0,April,2019,1,4,47059,2019
+Tennova Healthcare - McNairy Regional,705 E POPLAR AVE,Selmer,TN,38375.0,McNairy   ,7.0,Neither,MDH,26.0,May,2016,0,5,47109,2016
+Parkridge West Hospital,1000 HIGHWAY 28,Jasper,TN,37347.0,Marion   ,7.1,Metro,PPS,50.0,April,2015,1,4,47115,2015
+Copper Basin Medical Center,HIGHWAY 68,Copperhill,TN,37317.0,Polk   ,10.1,Metro,CAH,21.0,May,2017,0,5,47139,2017
+Good Shepherd Med Ctr ,404 NORTH KAUFMAN STREET,Linden,TX,75563.0,Cass   ,10.1,Neither,CAH,25.0,April,2014,0,4,48067,2014
+Weimar Medical Center,400 YOUENS DR,Weimar,TX,78962.0,Colorado   ,10.1,Neither,PPS,38.0,November,2017,0,11,48089,2018
+St. Mark's Medical Center,ONE ST MARK'S PLACE,LA GRANGE,TX,78945.0,Fayette,7.0,Neither,REH,0.0,October,2023,0,10,48149,2024
+East Texas Medical Center Mount Vernon,500 S STATE HWY 37,Mt Vernon,TX,75457.0,Franklin   ,9.0,Neither,MDH,49.0,December,2014,1,12,48159,2015
+Nix Community General Hospital,230 WEST MILLER STREET,Dilley,TX,78017.0,Frio   ,7.0,Neither,PPS,18.0,September,2016,0,9,48163,2017
+Chillicothe Hospital,303 AVENUE I,Chillicothe,TX,79225.0,Hardeman   ,10.2,Neither,CAH,21.0,July,2019,1,7,48197,2020
+Lake Whitney Med Ctr,200 N SAN JACINTO STREET,Whitney,TX,76692.0,Hill   ,10.1,Neither,MDH,49.0,March,2014,0,3,48217,2014
+Hunt Regional Community Hospital of Commerce,2900 STERLING HART DRIVE,Commerce,TX,75428.0,Hunt   ,7.2,Metro,CAH,24.0,May,2015,0,5,48231,2015
+Stamford Memorial Hospital,1601 COLUMBIA STREET,Stamford,TX,79553.0,Jones   ,7.1,Metro,PPS,22.0,July,2018,1,7,48253,2019
+Hamlin Memorial Hospital,632 N W SECOND STREET,Hamlin,TX,79520.0,Jones   ,10.1,Metro,MDH,25.0,July,2019,1,7,48253,2020
+Little River Healthcare Cameron Hospital,806 N CROCKETT,Cameron,TX,76520.0,Milam   ,7.1,Neither,PPS,6.0,December,2018,0,12,48331,2019
+Little River Healthcare Rockdale Hospital,1700 BRAZOS,Rockdale,TX,76567.0,Milam   ,7.1,Neither,CAH,25.0,December,2018,0,12,48331,2019
+Central Hospital of Bowie,705 E Greenwood Ave,Bowie,TX,76230.0,Montague   ,7.0,Neither,MDH,37.0,February,2020,0,2,48337,2020
+East Texas Medical Center Clarksville,3000 W MAIN ST,Clarksville,TX,75426.0,Red River   ,7.2,Neither,MDH,43.0,December,2014,0,12,48387,2015
+Care Regional Medical Ctr,1711 W WHEELER AVENUE,Aransas Pass,TX,78336.0,San Patricio   ,4.1,Metro,PPS,63.0,August,2017,0,8,48409,2018
+East Texas Medical Center Gilmer,712 NORTH WOOD,Gilmer,TX,75644.0,Upshur   ,7.1,Metro,PPS,37.0,October,2014,0,10,48459,2015
+Texas General - Van Zandt Regional Medical Center,707 N WALDRIP ST,Grand Saline,TX,75140.0,Van Zandt   ,7.0,Neither,PPS,1.0,August,2019,0,8,48467,2020
+Gulf Coast Medical Center,10141 US 59 NORTH,Wharton,TX,77488.0,Wharton   ,7.1,Micro,PPS,94.0,November,2016,0,11,48481,2017
+Mountain View Regional Hospital,"310 Third Street, NE",Norton,VA,24273.0,Norton,4.0,Micro,PPS,20.0,January,2020,1,1,51720,2020
+Bluefield Regional Medical Center,500 Cherry St,Bluefield,WV,24701.0,Mercer   ,4.0,Micro,MDH,57.0,July,2020,1,7,54055,2021

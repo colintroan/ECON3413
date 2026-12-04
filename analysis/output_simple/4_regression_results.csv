@@ -1,0 +1,9 @@
+specification,effect_per_100k,std_error,ci_low,ci_high,p_value,treated_counties,control_counties,observations
+"Main: 2015-16 closures, before 2010-14 vs after 2017-19",-1.365,2.859,-6.969,4.239,0.633,19,57,608
+County + year fixed effects,-1.365,3.07,-7.382,4.652,0.657,19,57,608
+Population-weighted,-6.612,4.055,-14.56,1.335,0.103,19,57,608
+Complete closures only,-3.283,2.964,-9.093,2.526,0.268,12,36,384
+After-period extended to 2017-2024,-2.902,3.063,-8.906,3.102,0.343,19,57,988
+2016 closures only (before 2011-15),3.13,3.793,-4.304,10.565,0.409,10,30,320
+Hidden counts set to 1,0.574,3.861,-6.994,8.142,0.882,19,57,608
+Hidden counts set to 9,0.506,4.384,-8.087,9.098,0.908,19,57,608
